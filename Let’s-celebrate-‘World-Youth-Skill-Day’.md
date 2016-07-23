@@ -7,3 +7,5 @@ After this global recognition, lot of initiatives has been taken by Indian Gover
 The sole aim of this enterprise is to ensure the equitable quality education and life long learning for all as well as to keep up a stepping stone towards an inclusive and sustainable economic growth with productive employment and decent work for all.
 
 The agenda of the year post-2015 was announced as ‘Youth skills for work and life’ – A demand of 21st century young brigade.
+
+visit our website :- [http://www.vendorplus.co.in/](http://www.vendorplus.co.in/)
